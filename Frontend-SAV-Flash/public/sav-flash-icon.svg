@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="flashGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A54CF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2563EB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="45" fill="url(#flashGradient)" stroke="#0A54CF" stroke-width="2"/>
+
+  <!-- Flash symbol (using the provided path) -->
+  <path d="M35 25 L50 15 L50 35 L65 45 L50 35 L50 55 L35 45 Z" fill="white" transform="translate(8,8) scale(0.8)"/>
+
+  <!-- SAV text -->
+  <text x="50" y="75" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">FLASH</text>
+</svg>

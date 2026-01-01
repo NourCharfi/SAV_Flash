@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SAV_Flash.Interventions.Domain\SAV_Flash.Interventions.Domain.csproj" />
+    <ProjectReference Include="..\..\..\Shared\SAV_Flash.Shared.DTOs\SAV_Flash.Shared.DTOs.csproj" />
+  </ItemGroup>
+
+</Project>

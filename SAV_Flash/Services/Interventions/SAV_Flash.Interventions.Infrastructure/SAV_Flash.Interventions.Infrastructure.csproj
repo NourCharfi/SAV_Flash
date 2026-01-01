@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.105.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.0" />
+    <PackageReference Include="QuestPDF" Version="2024.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SAV_Flash.Interventions.Domain\SAV_Flash.Interventions.Domain.csproj" />
+    <ProjectReference Include="..\SAV_Flash.Interventions.Application\SAV_Flash.Interventions.Application.csproj" />
+    <ProjectReference Include="..\..\..\Shared\SAV_Flash.Shared.Common\SAV_Flash.Shared.Common.csproj" />
+    <ProjectReference Include="..\..\..\Shared\SAV_Flash.Shared.DTOs\SAV_Flash.Shared.DTOs.csproj" />
+  </ItemGroup>
+
+</Project>

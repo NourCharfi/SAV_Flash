@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.105.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SAV_Flash.Interventions.Application\SAV_Flash.Interventions.Application.csproj" />
+    <ProjectReference Include="..\SAV_Flash.Interventions.Infrastructure\SAV_Flash.Interventions.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\..\Shared\SAV_Flash.Shared.DTOs\SAV_Flash.Shared.DTOs.csproj" />
+    <ProjectReference Include="..\..\..\Shared\SAV_Flash.Shared.Common\SAV_Flash.Shared.Common.csproj" />
+  </ItemGroup>
+
+</Project>
